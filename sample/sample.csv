@@ -1,0 +1,61 @@
+make,model,year,type,numberOfSeats,location.city,location.state,dailyPrice.amount,dailyPriceBeforeDiscount.amount,totalTripPrice.amount,dailyPrice.currency,rating,completedTrips,isAllStarHost,isNewListing,details.trim,details.transmission,details.fuelType,details.vehicleClass,details.includedDistance.daily.value,details.includedDistance.daily.unlimited,details.weeklyDiscountPercentage,details.monthlyDiscountPercentage,details.reviewCount,details.favoriteCount
+Chevrolet,Trax,2025,SUV,5,Los Angeles,CA,63.37,65.5,190.09,USD,4.9583,25,True,False,ACTIV,Automatic,GASOLINE,STANDARD,200,False,10,28,24,136
+Tesla,Model 3,2023,CAR,5,Los Angeles,CA,70.42,71.63,211.26,USD,4.9756,47,False,False,Base,Automatic,ELECTRIC,STANDARD,200,False,7,20,41,256
+Honda,Civic,2014,CAR,5,Los Angeles,CA,59.8,60.91,179.39,USD,5,28,True,False,LX,Automatic,GASOLINE,STANDARD,200,False,5,20,27,116
+Chevrolet,Blazer,2023,SUV,5,Los Angeles,CA,65.94,68.16,197.84,USD,4.9875,87,True,False,LT,Automatic,GASOLINE,STANDARD,250,False,10,32,80,457
+Kia,Sorento Hybrid,2021,SUV,6,Los Angeles,CA,73.78,76.58,221.34,USD,5,22,False,False,S,Automatic,HYBRID,STANDARD,200,False,11,26,18,101
+Genesis,G70,2024,CAR,5,Culver City,CA,78.57,79.92,235.7,USD,4.9703,108,True,False,2.5T,Automatic,GASOLINE,STANDARD,200,False,5,20,101,457
+Hyundai,Elantra,2024,CAR,5,Burbank,CA,70.23,74.16,210.67,USD,5,34,False,False,SEL,Automatic,GASOLINE,STANDARD,200,False,25,45,30,160
+Volkswagen,Tiguan,2024,SUV,7,Los Angeles,CA,52.13,58.05,156.39,USD,5,47,False,False,S,Automatic,GASOLINE,STANDARD,200,False,16,30,41,162
+Chevrolet,Trailblazer,2023,SUV,5,Los Angeles,CA,69.78,72.13,209.33,USD,4.9859,75,True,False,LT,Automatic,GASOLINE,STANDARD,200,False,10,28,71,375
+Toyota,Corolla,2024,CAR,5,Burbank,CA,67.94,71.57,203.81,USD,4.8947,42,False,False,LE,Automatic,GASOLINE,STANDARD,200,False,25,45,38,152
+Nissan,Pathfinder,2024,SUV,8,Los Angeles,CA,66.06,71.5,198.18,USD,4.9483,62,False,False,S,Automatic,GASOLINE,STANDARD,200,False,16,26,58,233
+Toyota,RAV4 Hybrid,2024,SUV,5,South El Monte,CA,66.74,68.06,200.21,USD,5,37,True,False,LE,Automatic,HYBRID,STANDARD,200,False,5,20,36,242
+BMW,X5,2020,SUV,5,Los Angeles,CA,89.01,91.39,267.01,USD,5,17,False,False,xDrive40i,Automatic,GASOLINE,STANDARD,200,False,7,25,14,116
+Volkswagen,Tiguan,2020,SUV,5,Los Angeles,CA,79.01,81.57,237.04,USD,5,6,True,False,SE R-Line Black,Automatic,GASOLINE,STANDARD,200,False,12,27,5,19
+Hyundai,Kona,2027,SUV,5,Glendale,CA,71.3,75.3,213.91,USD,,0,False,True,SE,Automatic,GASOLINE,STANDARD,200,False,20,35,0,3
+BMW,X7,2021,SUV,7,Los Angeles,CA,106.09,108.96,318.29,USD,5,7,False,False,xDrive40i,Automatic,GASOLINE,STANDARD,200,False,10,25,5,75
+Kia,Sedona,2021,PASSENGER_MINIVAN,8,Gardena,CA,63.47,66.53,190.42,USD,5,16,False,False,EX,Automatic,GASOLINE,STANDARD,200,False,15,25,15,64
+Nissan,Sentra,2025,CAR,5,Pasadena,CA,73.75,74.9,221.24,USD,5,52,True,False,SV,Automatic,GASOLINE,STANDARD,200,False,5,20,49,137
+Volkswagen,Tiguan,2021,SUV,5,Hawthorne,CA,44.32,45.45,132.96,USD,5,14,False,False,SE R-Line Black,Automatic,GASOLINE,STANDARD,200,False,5,20,12,60
+Mercedes-Benz,GLC-Class,2018,SUV,5,Alhambra,CA,67.46,72.26,202.38,USD,4.9,10,False,False,GLC 300,Automatic,GASOLINE,STANDARD,200,False,20,45,10,159
+Honda,HR-V,2024,SUV,5,Los Angeles,CA,78.99,80.23,236.96,USD,4.8696,24,False,False,Sport,Automatic,GASOLINE,STANDARD,200,False,9,22,23,93
+Kia,Carnival,2026,PASSENGER_MINIVAN,8,Glendale,CA,104.73,121.69,314.19,USD,4.9655,32,False,False,LXS,Automatic,GASOLINE,STANDARD,250,False,25,35,29,88
+Volvo,XC40,2024,SUV,5,Los Angeles,CA,74.32,79.32,222.95,USD,,0,True,False,Plus Bright Theme,Automatic,HYBRID,STANDARD,200,False,20,45,0,2
+Hyundai,Santa Fe Sport,2017,SUV,5,Los Angeles,CA,60.81,65.11,182.42,USD,,0,False,True,2.4L,Automatic,GASOLINE,STANDARD,200,False,20,35,0,1
+INFINITI,QX60,2020,SUV,7,View Park-Windsor Hills,CA,69.84,74.81,209.54,USD,5,3,True,False,LUXE,Automatic,GASOLINE,STANDARD,200,False,20,45,2,38
+Volkswagen,Atlas,2024,SUV,7,Los Angeles,CA,97.26,99.88,291.79,USD,5,2,False,False,2.0T SE w/Technology,Automatic,GASOLINE,STANDARD,200,False,10,25,2,14
+BMW,X1,2023,SUV,5,Los Angeles,CA,110.15,111.9,330.44,USD,5,56,True,False,xDrive28i,Automatic,GASOLINE,STANDARD,,True,5,20,49,777
+Ford,EcoSport,2021,SUV,5,Los Angeles,CA,42.52,46.39,127.56,USD,4.9524,97,True,False,SE,Automatic,GASOLINE,STANDARD,200,False,15,45,84,226
+Chevrolet,Trailblazer,2021,SUV,5,Los Angeles,CA,63.8,65.95,191.41,USD,4.9211,42,True,False,LS,Automatic,GASOLINE,STANDARD,200,False,10,28,38,113
+Toyota,Sienna,2023,PASSENGER_MINIVAN,8,Commerce,CA,82.13,88.03,246.39,USD,,1,True,True,LE,Automatic,HYBRID,STANDARD,200,False,20,45,0,11
+Nissan,Pathfinder,2022,SUV,8,Los Angeles,CA,82.44,84.64,247.31,USD,4.96,29,True,False,SV,Automatic,GASOLINE,STANDARD,200,False,14,30,25,105
+Tesla,Model Y,2021,SUV,5,Los Angeles,CA,107.64,114.61,322.92,USD,5,20,True,False,Long Range,Automatic,ELECTRIC,STANDARD,,True,14,30,19,155
+Mazda,CX-5,2016,SUV,5,Los Angeles,CA,69.36,70.44,208.07,USD,5,23,True,False,Grand Touring,Automatic,GASOLINE,STANDARD,200,False,5,25,21,102
+Kia,Telluride,2025,SUV,7,Los Angeles,CA,85.13,90.9,255.39,USD,4.9592,56,False,False,S,Automatic,GASOLINE,STANDARD,200,False,15,35,49,155
+Toyota,Corolla,2025,CAR,5,Los Angeles,CA,69.67,74.1,208.99,USD,5,31,True,False,LE,Automatic,GASOLINE,STANDARD,200,False,20,45,28,60
+Audi,e-tron,2019,SUV,5,Los Angeles,CA,100.27,103.55,300.81,USD,5,1,True,True,Prestige,Automatic,ELECTRIC,STANDARD,200,False,10,29,1,6
+Jaguar,F-PACE,2018,SUV,5,Los Angeles,CA,82.52,85.67,247.57,USD,5,9,False,False,30t R-Sport,Automatic,GASOLINE,STANDARD,200,False,10,27,8,71
+Chevrolet,Cruze,2019,CAR,5,Alhambra,CA,56.92,57.97,170.76,USD,5,32,False,False,LS,Automatic,GASOLINE,STANDARD,200,False,5,25,29,43
+Volkswagen,Atlas,2018,SUV,7,Los Angeles,CA,72.75,74.28,218.23,USD,5,28,False,False,,Automatic,GASOLINE,STANDARD,200,False,6,25,21,77
+Hyundai,Elantra N,2026,CAR,5,Los Angeles,CA,89.1,94.6,267.3,USD,5,14,False,False,Base,Automatic,GASOLINE,STANDARD,200,False,20,35,13,65
+Mercedes-Benz,GLC-Class,2020,SUV,5,Inglewood,CA,69.1,70.56,207.29,USD,5,3,True,False,GLC 300,Automatic,GASOLINE,STANDARD,200,False,5,20,3,32
+Toyota,Camry Hybrid,2026,CAR,5,Los Angeles,CA,79.38,84.28,238.14,USD,4.8667,16,False,False,Nightshade,Automatic,HYBRID,STANDARD,200,False,20,35,15,76
+Toyota,Corolla,2026,CAR,5,Hawthorne,CA,63.03,64.14,189.08,USD,4.9659,95,False,False,LE,Automatic,GASOLINE,STANDARD,200,False,5,45,88,135
+Kia,EV6,2025,SUV,5,Burbank,CA,100.32,101.91,300.95,USD,5,38,True,False,Wind,Automatic,ELECTRIC,STANDARD,,True,5,20,34,167
+Mercedes-Benz,GLC-Class,2019,SUV,5,Inglewood,CA,66.56,67.96,199.69,USD,5,13,True,False,GLC 300,Automatic,GASOLINE,STANDARD,200,False,5,20,12,133
+Audi,Q5,2019,SUV,5,Inglewood,CA,69.73,71.11,209.2,USD,,0,False,True,Premium Plus,Automatic,GASOLINE,STANDARD,200,False,14,45,0,2
+Lincoln,Corsair,2022,SUV,5,Los Angeles,CA,76.82,79.8,230.46,USD,5,8,True,False,Standard,Automatic,GASOLINE,STANDARD,200,False,14,32,6,39
+Hyundai,Santa Fe Sport,2018,SUV,5,Alhambra,CA,57.98,62.08,173.94,USD,4.8696,28,False,False,2.0T Ultimate,Automatic,GASOLINE,STANDARD,200,False,20,45,23,204
+Chevrolet,Bolt EUV,2022,SUV,5,Inglewood,CA,57.02,58.14,171.07,USD,5,10,False,False,LT,Automatic,ELECTRIC,STANDARD,200,False,5,20,9,29
+BMW,X7,2025,SUV,7,Los Angeles,CA,139.29,141.52,417.88,USD,4.9211,49,False,False,xDrive40i,Automatic,HYBRID,DELUXE,150,False,5,20,38,517
+Chevrolet,Trailblazer,2023,SUV,5,Los Angeles,CA,68.29,73.16,204.89,USD,4.913,156,True,False,LT,Automatic,GASOLINE,STANDARD,200,False,15,45,114,368
+Honda,Civic,2017,CAR,5,Los Angeles,CA,79.73,83.94,239.19,USD,4.9655,32,True,False,EX,Automatic,GASOLINE,STANDARD,,True,12,27,29,193
+BMW,X3,2019,SUV,5,Los Angeles,CA,76.41,81.88,229.24,USD,5,9,False,False,sDrive30i,Automatic,GASOLINE,STANDARD,200,False,15,25,8,65
+BMW,X1,2016,SUV,5,Los Angeles,CA,76.34,77.86,229.02,USD,5,39,True,False,xDrive28i,Automatic,GASOLINE,STANDARD,200,False,5,20,38,264
+Kia,EV6,2025,SUV,5,Los Angeles,CA,71.1,76.17,213.31,USD,4.9787,59,False,False,Light Long Range,Automatic,ELECTRIC,STANDARD,200,False,20,35,47,148
+Mercedes-Benz,C-Class,2017,CAR,4,Los Angeles,CA,95.26,100.66,285.77,USD,5,29,False,False,C 300,Automatic,GASOLINE,STANDARD,200,False,10,25,24,327
+Kia,Niro EV,2026,SUV,5,Los Angeles,CA,64.75,69.65,194.24,USD,5,8,False,False,Wind,Automatic,ELECTRIC,DELUXE,200,False,20,35,6,55
+Porsche,Macan,2017,SUV,5,Los Angeles,CA,82.55,88.48,247.65,USD,5,2,False,False,Base,Automatic,GASOLINE,STANDARD,200,False,10,25,1,34
+Jeep,Wrangler Unlimited,2021,SUV,5,Inglewood,CA,92.48,95.46,277.43,USD,4.9737,46,False,False,Willys,Automatic,GASOLINE,STANDARD,200,False,6,45,38,379
+Honda,CR-V Hybrid,2024,SUV,5,Glendale,CA,92.74,94.71,278.21,USD,5,27,True,False,Sport-L,Automatic,HYBRID,STANDARD,200,False,5,30,25,88

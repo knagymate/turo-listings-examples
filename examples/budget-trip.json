@@ -1,0 +1,8 @@
+{
+  "location": "phoenix",
+  "fromDate": "2027-03-05T10:00",
+  "untilDate": "2027-03-08T10:00",
+  "sortBy": "daily_price_low_to_high",
+  "maxTotalPrice": 200,
+  "maxVehiclesReturn": 50
+}

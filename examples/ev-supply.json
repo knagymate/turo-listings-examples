@@ -1,0 +1,7 @@
+{
+  "location": "san diego",
+  "fuelType": [
+    "ELECTRIC"
+  ],
+  "maxVehiclesReturn": 50
+}

@@ -1,0 +1,12 @@
+{
+  "location": "los angeles",
+  "makes": [
+    "Tesla"
+  ],
+  "models": [
+    "Model 3",
+    "Model Y"
+  ],
+  "yearFrom": 2022,
+  "maxVehiclesReturn": 50
+}

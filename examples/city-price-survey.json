@@ -1,0 +1,7 @@
+{
+  "location": "miami",
+  "fromDate": "2027-03-05T10:00",
+  "untilDate": "2027-03-08T10:00",
+  "includeDetails": false,
+  "maxVehiclesReturn": 50
+}

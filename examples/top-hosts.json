@@ -1,0 +1,8 @@
+{
+  "location": "denver",
+  "vehicleType": [
+    "SUV"
+  ],
+  "allStarHostOnly": true,
+  "maxVehiclesReturn": 50
+}
