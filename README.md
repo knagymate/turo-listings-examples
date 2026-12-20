@@ -17,6 +17,11 @@ These examples use the [Turo Vehicle Listings Scraper](https://apify.com/knagyma
 
 All fields are described in [FIELDS.md](FIELDS.md). [sample/sample.csv](sample/sample.csv) has 60 real rows. Reviewer, host and review identifiers, links and reply texts are removed, dates are cut to the day and long texts are shortened.
 
+## Free dataset and article
+
+- **Dataset:** 56,888 cars in 15 US cities, collected with this Actor in December 2026, on [Kaggle](https://www.kaggle.com/datasets/mtkovcsnagy/turo-listings-in-15-us-cities-by-host-fleet-size) and [Hugging Face](https://huggingface.co/datasets/knagymate/turo-listings-15-us-cities). It is a simplified version with rounded prices and trip counts, and without links and IDs.
+- **Article:** [7% of Turo hosts have 44% of the cars](https://dev.to/knagymate/7-of-turo-hosts-have-44-of-the-cars-i-counted-56888-listings-in-15-us-cities-4j2m), with charts and Python code.
+
 ## Who it is for
 
 - **Turo hosts:** set your price next to similar cars in your city
